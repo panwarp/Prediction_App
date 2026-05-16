@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Visual Studio / VS Code scratch
+.vs/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local QA images only — don't ship to the deploy
+previews/
