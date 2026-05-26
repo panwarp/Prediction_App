@@ -2,7 +2,7 @@
 
 A live front-end for the trained Extra Trees model from *"Experimental and
 Modeling Analysis of Stick–Slip Friction in Reciprocating Hydraulic Rod–Seal
-Interfaces"* (O. Mohammed, Dr. Pawan Panwar, P. Michael — MSOE Fluid Power
+Interfaces"* (Dr. Pawan Panwar, P. Michael, O. Mohammed, S. Daler — MSOE Fluid Power
 Institute, 2026).
 
 Visitors scan the QR on the poster and either:
